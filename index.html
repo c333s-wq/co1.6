@@ -6,14 +6,14 @@ body{margin:0;background:#090a0d;color:#ddd;font:14px Arial;display:grid;place-c
 #gameContainer{width:min(100vw,calc((100dvh - 54px)*1.71833),1031px);aspect-ratio:1031/600}
 #status{position:absolute;inset:50% 0 auto;text-align:center;pointer-events:none}
 footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 10px;background:#15191f;color:#bfc3ca;border-top:1px solid #373c45;font-size:13px}
-footer span{margin-right:auto}
+footer>span{margin-right:auto}
 footer a,footer button{display:grid;place-items:center;width:40px;height:40px;border:0;padding:0;background:transparent;color:#e3e7ed;cursor:pointer;border-radius:4px}
 footer a:hover{background:#5865f2;color:white}
 footer button:hover{background:#a4420b;color:white}
 button:disabled{opacity:.55;cursor:wait}
 button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:3px}
 @media(max-width:400px){footer{gap:8px;font-size:12px}}
-@media(orientation:landscape) and (max-height:500px){footer{justify-content:center}footer span{margin-right:0}}
+@media(orientation:landscape) and (max-height:500px){footer{justify-content:center}footer>span{margin-right:0}}
 </style>
 <main>
 <div id="gameContainer"></div><span id="status" role="status"></span>
