@@ -36,6 +36,7 @@ button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:3px}
 <script src="sfs.js"></script><script src="arena.js"></script>
 <script>let bundleUrl;const nativeOpen=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(method,url,...args){if(url==="/assets"&&bundleUrl)url=bundleUrl;return nativeOpen.call(this,method,url,...args)};</script>
 <script src="bridge.js"></script>
+<script data-game="co16" src="cr-replay.js"></script>
 <script src="public-profile.js"></script>
 <script src="co16-profile.js?v=2"></script>
 <script src="UnityLoader.js"></script>
